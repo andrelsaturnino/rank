@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking da Guilda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+        }
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+        #ranking-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .player-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            background-color: #f9f9f9;
+            border-radius: 6px;
+            font-size: 1.1rem;
+        }
+        .player-item:nth-child(odd) {
+            background-color: #f3f3f3;
+        }
+        .player-name {
+            font-weight: bold;
+        }
+        .player-points {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 Ranking da Guilda</h1>
+        <ul id="ranking-list">
+            <p>Carregando ranking...</p>
+        </ul>
+    </div>
+
+    <script>
+        const api_url = 'https://[SUA-URL-DO-VERCEL].vercel.app/api/rank';
+
+        async function getRanking() {
+            try {
+                const response = await fetch(api_url);
+                const rankingData = await response.json();
+
+                const list = document.getElementById('ranking-list');
+                list.innerHTML = ''; // Limpa a lista antes de preencher
+
+                if (rankingData.length === 0) {
+                    list.innerHTML = '<p>Nenhum jogador encontrado.</p>';
+                    return;
+                }
+
+                rankingData.forEach((player, index) => {
+                    const listItem = document.createElement('li');
+                    listItem.className = 'player-item';
+                    listItem.innerHTML = `
+                        <span class="player-name">${index + 1}. ${player.name}</span>
+                        <span class="player-points">${player.totalPoints} pontos</span>
+                    `;
+                    list.appendChild(listItem);
+                });
+            } catch (error) {
+                console.error('Erro ao carregar o ranking:', error);
+                const list = document.getElementById('ranking-list');
+                list.innerHTML = '<p>Erro ao carregar o ranking. Verifique a URL da API.</p>';
+            }
+        }
+
+        getRanking();
+    </script>
+</body>
+</html>

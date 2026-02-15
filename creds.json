@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "botcredito-471218",
+  "private_key_id": "d36a4348fcab73b1a4ac9eb35a1b2b8fbd21c4ae",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCPtvyyMc6KeZjJ\ns7ZVHWIspVwhBScF2ARUa/+3oNU9FUUcCM2XZeI8+QvRpzJ8mfXhnN1yVKzhAF+4\n2ykzw/rzABI7r0yDkehS0BZxxJ181n7rjNL0oXd6By9Ydj3FhXZqMuRQgsu3nf6N\nJpI3GixJlIqJR2WYfaq2qSUYdA1e4qlNdWAB0ZKot0T+OQpBZFNgtgEIOVE8qKT1\nuZcxq84T03XNAqs/C2Zdip99THWmRfOCpG0Eyv1mUCJtrwyVYoQRT2buXrcxr7hz\na7L9Vx4GATVy4itxWPplA6ttscS/h9jf869uYbPfNlDSrfhGyRgil9UagyllEBxj\n5F1KXQOpAgMBAAECggEAD9OZxAD2qyrFb+8F1R1BhsOmH+/KkprtrSNgm6cPXKT3\nQaVZiML8VXUiv1GfnnexC4nEHFdlW3j4Uan3AV+jhve6yk5diX67vET0t84sfsc7\nXnLZd33Bo9NfPCl3V4WBWyQkHxasWxn/4qj9AKr19htw3znY3yB1uJxrfKQpJcn7\nlePJZ4m8eXWkGKsJJ+plVIpF9OssMR0aByWBGRha4Aeye9wQyE9fJypuPF4PXcCN\nenWMINwpAYZHu/tPi/0jnTF7MhOkVPQxGLYphQki4NFI4HxqA/RBjtp3fFzVMn+C\n3TeFS+gVdRYdFfGjLYzis2e+4MhFkUMUpLpjrPvqdQKBgQDBs+qPHnMeiA4DALzj\nSo/oUoX/EFNinZERjOdn8tet/2DM8TXveuhZ5DtGhS4RnV+10CSiiZyRUtXRNyn3\nTdQyx8od1v48RZYXgsyItywzBqIITULUiAWe2w3DQaeCy673Toz+UIRenD6WU4/s\nwJJ6DIUN2ZUaEKtrlqongg/ZnQKBgQC972vJWRc++hLudrf9CijNhiU0/q1ln7qh\nB7ync6DTuYQ51WwSNBgkkOCPBlBuc7jNy8nuIeRETpjbai5f0bUMORpvMYrMv94S\nYNUkpR3phK6h5cqqsFCU4c+6gn0AuCJK2G0aShwIOOsKqrhz9fGDDmMS27EMBVVB\nYvKQHNwqfQKBgE2OO9wR1QXkc7fAE+DtebELWZtGbhyN+geM4xo7oR+JoLht26qH\nC4DyYMlbiZaD7E5fiEuLzaRiBjo+XA8omk26sLJB4ok/U1kWhc43iPrlLPsl9Bwk\nWhvAmUIUh31XEDb0vH8WvekjpeuKiZXBhORZHuzssUY+ZmQtbvNin/YBAoGAXQHM\nqkAyHeifNJ514jcDXAEAXz8G8eiRnyEGxIjejE8f7KIR1agk2mMHU4IoCK4qJLxS\nGYYHHVvPhkIsi0dJfL7JrwF3kmOx/xXjyZoBV8RdL3IzF/pWu1EIQ7B6PcvtHvF0\nG5eGupAEqKiIwmAA78gvw6BIxjYmVWp6lQ9M0JECgYBtV9oYlODj0zGebm7iOO29\nVVgk5+wRrfHdi6ZnFTjxXC0+lOylURKoGZJhpeG+r+bzeCCblNeFr6aOl8xmUzvT\nMXmkW6P+HHObCs17jlQB5BOYyE9Ksyb5v5HSuB2C0m2QePK5oOBPwOhj7WKbre2x\nI0WZEQj68658NtjEHtXA6A==\n-----END PRIVATE KEY-----\n",
+  "client_email": "discord-bot-sheets@botcredito-471218.iam.gserviceaccount.com",
+  "client_id": "105858846672500257655",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/discord-bot-sheets%40botcredito-471218.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
